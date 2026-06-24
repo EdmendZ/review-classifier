@@ -14,6 +14,7 @@ ROOT_DIR = Path(__file__).parents[1]
 DATA_DIR = ROOT_DIR / "data"        # 数据目录：存放原始数据和预处理后的数据
 MODELS_DIR = ROOT_DIR / "models"    # 模型目录：存放训练好的模型权重和配置
 LOGS_DIR = ROOT_DIR / "logs"        # 日志目录：存放 TensorBoard 训练日志
+CHECKPOINTS_DIR = ROOT_DIR / "checkpoints"  # 检查点目录：存放训练过程中的模型检查点
 
 # ========== 训练参数 ==========
 BATCH_SIZE = 10     # 每批训练的样本数
